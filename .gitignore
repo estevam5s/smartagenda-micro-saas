@@ -1,0 +1,16 @@
+
+.env
+.env.*
+node_modules/
+.next/
+.vercel/
+.sec-scan/
+supabase.txt
+env.txt
+.env.txt
+secrets.txt
+credentials.txt
+*.pem
+*.key
+creds.txt
+keys.txt
